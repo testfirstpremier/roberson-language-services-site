@@ -37,15 +37,13 @@
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
   @media(min-width:720px){.wrap{padding:0 32px 80px}}
 
-  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 18px}
-  .brand-wrap{display:flex;align-items:center;gap:15px;min-width:0;text-decoration:none}
-  .brand-logo{height:60px;width:auto;display:block;flex:0 0 auto}
-  @media(max-width:480px){.brand-logo{height:50px}}
+  .topbar{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:22px 0 18px;text-align:center}
+  .brand-wrap{display:flex;align-items:center;justify-content:center;min-width:0;text-decoration:none;text-align:center}
   .brand{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:-.01em;line-height:1;color:var(--navy)}
   .brand em{font-style:italic;color:var(--gold);font-weight:500}
   .brand small{display:block;font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.02em;color:var(--muted);margin-top:6px}
   .top-cta{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);background:#fff;padding:7px 12px;border-radius:999px;white-space:nowrap;text-decoration:none}
-  .sitenav{display:flex;gap:2px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+  .sitenav{display:flex;gap:2px;flex-wrap:wrap;justify-content:center;border-top:1px solid var(--line);padding-top:14px}
   .sitenav a{padding:8px 14px;border-radius:999px;font-weight:600;font-size:14.5px;color:var(--muted);text-decoration:none}
   .sitenav a:hover{background:#fff;color:var(--navy)}
 
@@ -115,7 +113,6 @@
 
   <div class="topbar">
     <a class="brand-wrap" href="index.html">
-      <img class="brand-logo" src="assets/logo-mark.png" alt="Roberson Language Services logo" width="700" height="652">
       <span class="brand">Roberson <em>Language</em> Services
         <small>Interpreters &amp; translators — booked in minutes</small>
       </span>
