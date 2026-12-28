@@ -47,7 +47,6 @@
 
   .hero{padding:48px 0 8px;max-width:860px}
   @media(min-width:720px){.hero{padding:64px 0 16px}}
-  .hero-logo{height:150px;width:auto;max-width:78vw;display:block;margin-bottom:28px}
   .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,6.2vw,64px);line-height:1.04;letter-spacing:-.015em;margin:0 0 20px;color:var(--navy)}
   .hero h1 em{font-style:italic;color:var(--gold)}
   .hero p{margin:0 0 28px;color:var(--muted);font-size:18px;line-height:1.65;max-width:600px}
@@ -155,9 +154,14 @@
   .sitenav a.active{background:#fff;color:var(--navy)}
   .svc-item h3 a{color:var(--navy);text-decoration:none}
   .svc-item h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+
+  .watermark{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(72vw,660px);z-index:0;pointer-events:none;opacity:.08}
+  .watermark img{display:block;width:100%;height:auto}
+  .wrap{position:relative;z-index:1}
 </style>
 </head>
 <body>
+<div class="watermark" aria-hidden="true"><img src="assets/logo.png" alt="" width="1000" height="895"></div>
 <div class="wrap">
 
   <div class="topbar">
@@ -179,7 +183,6 @@
   </nav>
 
   <section class="hero">
-    <img class="hero-logo" src="assets/logo.png" alt="Roberson Language Services — Translation, Interpretation, Transcription" width="1000" height="895">
     <h1>Language help for courts, clinics &amp; companies — <em>booked in minutes.</em></h1>
     <p>Local, vetted interpreters and translators across Fort Worth and Dallas — matched by AI in seconds, confirmed by a human, and tracked live from request to done. No call center. No phone tag. No waiting days for a quote.</p>
     <div class="hero-actions">

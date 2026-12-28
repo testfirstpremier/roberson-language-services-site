@@ -155,9 +155,14 @@
   .sitenav a.active{background:#fff;color:var(--navy)}
   .svc-item h3 a{color:var(--navy);text-decoration:none}
   .svc-item h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+
+  .watermark{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(72vw,660px);z-index:0;pointer-events:none;opacity:.08}
+  .watermark img{display:block;width:100%;height:auto}
+  .wrap{position:relative;z-index:1}
 </style>
 </head>
 <body>
+<div class="watermark" aria-hidden="true"><img src="assets/logo.png" alt="" width="1000" height="895"></div>
 <div class="wrap">
 
   <div class="topbar">

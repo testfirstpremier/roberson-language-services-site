@@ -106,9 +106,14 @@
   footer a{color:var(--muted);font-weight:600;text-decoration:none}
   footer a:hover{color:var(--navy)}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+  .watermark{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(72vw,660px);z-index:0;pointer-events:none;opacity:.08}
+  .watermark img{display:block;width:100%;height:auto}
+  .wrap{position:relative;z-index:1}
 </style>
 </head>
 <body>
+<div class="watermark" aria-hidden="true"><img src="assets/logo.png" alt="" width="1000" height="895"></div>
 <div class="wrap">
 
   <div class="topbar">
