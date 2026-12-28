@@ -153,6 +153,10 @@
   footer a{color:var(--muted);font-weight:600;text-decoration:none}
   footer a:hover{color:var(--navy)}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  .section.first{margin-top:40px}
+  .sitenav a.active{background:#fff;color:var(--navy)}
+  .svc-item h3 a{color:var(--navy);text-decoration:none}
+  .svc-item h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
 </style>
 </head>
 <body>
@@ -165,18 +169,16 @@
         <small>Interpreters &amp; translators — booked in minutes</small>
       </span>
     </a>
-    <a class="top-cta" href="#contact">Get a quote</a>
+    <a class="top-cta" href="index.html#contact">Get a quote</a>
   </div>
 
-  <nav class="sitenav" aria-label="Site sections">
-    <a href="#services">Services</a>
-    <a href="#technology">Technology</a>
-    <a href="#certified">Certified translation</a>
-    <a href="#languages">Languages</a>
-    <a href="#local">DFW local</a>
-    <a href="#industries">Who we serve</a>
-    <a href="careers.html">Work with us</a>
-    <a href="#contact">Contact</a>
+  <nav class="sitenav" aria-label="Site">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="services.html">Services &amp; Rates</a>
+    <a href="certified.html">Certified Translation</a>
+    <a href="technology.html">Technology</a>
+    <a href="careers.html">Careers</a>
+    <a href="index.html#contact">Contact</a>
   </nav>
 
   <section class="hero">
@@ -185,7 +187,7 @@
     <p>Local, vetted interpreters and translators across Fort Worth and Dallas — matched by AI in seconds, confirmed by a human, and tracked live from request to done. No call center. No phone tag. No waiting days for a quote.</p>
     <div class="hero-actions">
       <a class="btn btn-gold" href="https://www.facebook.com/61598054044845" target="_blank" rel="noopener">Book an interpreter →</a>
-      <a class="btn btn-ghost" href="#certified">Certified translation</a>
+      <a class="btn btn-ghost" href="certified.html">Certified translation</a>
       <a class="btn btn-ghost" href="careers.html">I’m a linguist — work with us</a>
     </div>
     <div class="hero-stats">
@@ -206,134 +208,58 @@
       <div class="svc-item">
         <span class="svc-num">01</span>
         <div>
-          <h3>On-site interpreting</h3>
-          <p>A qualified interpreter comes to your courtroom, clinic, office, or school — anywhere in the DFW area. <strong>2-hour minimum, plainly stated.</strong> Mileage included inside Tarrant &amp; Dallas counties.</p>
+          <h3><a href="services.html">On-site interpreting</a></h3>
+          <p>A qualified interpreter comes to your courtroom, clinic, office, or school — anywhere in the DFW area.</p>
         </div>
         <div class="svc-price">$95<small>from, per session · 2-hr min</small></div>
       </div>
       <div class="svc-item">
         <span class="svc-num">02</span>
         <div>
-          <h3>Video interpreting</h3>
-          <p>Face-to-face on a screen when in person isn’t practical. Works on any phone, tablet, or computer — link sent instantly, no app to install.</p>
+          <h3><a href="services.html">Video interpreting</a></h3>
+          <p>Face-to-face on a screen when in person isn’t practical.</p>
         </div>
         <div class="svc-price">$85 – $115<small>per session · 1-hr min</small></div>
       </div>
       <div class="svc-item">
         <span class="svc-num">03</span>
         <div>
-          <h3>Phone interpreting</h3>
-          <p>The fastest option — connected to an interpreter in under a minute. No booking window needed.</p>
+          <h3><a href="services.html">Phone interpreting</a></h3>
+          <p>The fastest option — connected to an interpreter in under a minute.</p>
         </div>
         <div class="svc-price">$1.85<small>per minute · no session fee</small></div>
       </div>
       <div class="svc-item">
         <span class="svc-num">04</span>
         <div>
-          <h3>Document translation &amp; transcription</h3>
-          <p>Send a file, get an exact price in under an hour, and receive work drafted with AI help and finished by a qualified human — then checked by a second linguist. Transcription comes with speaker labels and timestamps. Standard turnaround 24–48 hours; same-day rush available.</p>
+          <h3><a href="services.html">Document translation &amp; transcription</a></h3>
+          <p>Send a file, get an exact price in under an hour, and receive work drafted with AI help and finished by a qualified human — then checked by a second linguist.</p>
         </div>
         <div class="svc-price">$0.08<small>per word · exact quote &lt; 1 hr</small></div>
       </div>
       <div class="svc-item">
         <span class="svc-num">05</span>
         <div>
-          <h3>Certified translation</h3>
-          <p>Birth &amp; marriage certificates, court orders, diplomas and USCIS packets — with a signed Certificate of Accuracy. <a href="#certified">See certified details ↓</a></p>
+          <h3><a href="services.html">Certified translation</a></h3>
+          <p>Birth &amp; marriage certificates, court orders, diplomas and USCIS packets — with a signed Certificate of Accuracy.</p>
         </div>
         <div class="svc-price">$39<small>from, per page · cert. included</small></div>
       </div>
     </div>
-    <p class="fineprint">No hidden fees. No charge until you approve the fixed quote. After-hours and weekend coverage available — quoted up front, never added after.</p>
+    <p class="fineprint">Full rate card, published terms, languages, and who we serve are on the <a href="services.html">Services &amp; Rates page</a>.</p>
   </section>
 
-  <section class="section" id="technology">
+  <section class="section" id="how">
     <div class="section-head">
-      <h2>Built to be ahead — AI where it helps, humans where it counts</h2>
-      <p class="lede">National firms still run on inboxes and phone trees. We run on a system that matches, drafts, tracks, and proves every job — so you get speed without losing accuracy or accountability.</p>
+      <h2>How it works</h2>
+      <p class="lede">Three steps, all visible. You always know where your job stands — no chasing, no guessing.</p>
     </div>
-
-    <div class="tech-stats">
-      <div><b>~2 min</b><span>Average AI match time</span></div>
-      <div><b>47 sec</b><span>Avg. phone connect</span></div>
-      <div><b>24–48 hr</b><span>Standard translation delivery</span></div>
-      <div><b>Live</b><span>Status on every job, no calls needed</span></div>
+    <div class="steps" aria-label="How it works">
+      <span><b>1.</b> You ask — quote in &lt;60 min</span><span class="arrow">→</span>
+      <span><b>2.</b> AI matches, human confirms (~2 min)</span><span class="arrow">→</span>
+      <span><b>3.</b> Track it live — job done &amp; reviewed</span>
     </div>
-
-    <div class="svc">
-      <div class="svc-item">
-        <span class="svc-num">AI</span>
-        <div>
-          <h3>AI Smart Match in seconds, not hours</h3>
-          <p>Our matching engine scores every available linguist instantly — language pair, court/medical certification, setting experience, distance to your location, and past ratings for that exact job type. The best fit gets the offer first with a countdown timer. If they pass, it moves to the next linguist automatically — and a human confirms every match before it’s final.</p>
-        </div>
-        <div class="svc-price">~2 min<small>average match time</small></div>
-      </div>
-      <div class="svc-item">
-        <span class="svc-num">AI</span>
-        <div>
-          <h3>AI draft, human perfected — every time</h3>
-          <p>For documents and transcription, AI creates a fast first draft with speaker labels, timestamps, and terminology checks. A qualified linguist then edits every line, and a second linguist reviews before delivery. That’s how we hit 24–48 hour turnarounds without cutting corners — and why we can promise 100% human final review.</p>
-        </div>
-        <div class="svc-price">2-person<small>review on documents</small></div>
-      </div>
-      <div class="svc-item">
-        <span class="svc-num">AI</span>
-        <div>
-          <h3>Instant quotes &amp; smart scheduling</h3>
-          <p>Send a document and we count words, detect the language, and flag certification needs right away — so your fixed quote arrives within one business hour, itemized. For interpreting, real availability is checked before anything is confirmed, double-booking is prevented, and reminders go out automatically. No back-and-forth emails to lock a time.</p>
-        </div>
-        <div class="svc-price">&lt; 60 min<small>fixed written quote</small></div>
-      </div>
-      <div class="svc-item">
-        <span class="svc-num">✓</span>
-        <div>
-          <h3>Proof, privacy &amp; performance on record</h3>
-          <p>Every job leaves an audit trail: who was matched, when they accepted, when they arrived or connected, and who reviewed the work. Files move through encrypted channels — not personal email. Linguists are background-checked and credential-verified before they ever see a job, with HIPAA-aware handling for medical work and strict confidentiality for court and probation matters. Fill rate, on-time rate, and response time are tracked on every job, so problems get fixed before you ever feel them.</p>
-        </div>
-        <div class="svc-price">Tracked<small>audit trail per job</small></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="certified">
-    <div class="section-head">
-      <h2>Certified translation</h2>
-      <p class="lede">The page courts, schools, and USCIS actually ask for — done locally, signed, and ready to file.</p>
-    </div>
-    <div class="cert-grid">
-      <div class="cert-copy">
-        <p>Every certified translation includes a <strong>signed Certificate of Accuracy</strong> stating the translator is competent in both languages and the translation is complete and accurate to the best of their knowledge — formatted for court, government, and USCIS submission. Digital signed copy included; printed &amp; sealed copy available for pickup in White Settlement or by mail.</p>
-        <p class="note"><strong>Turnaround:</strong> Most 1–3 page certificates in 24 hours. Longer packets in 24–48 hours. Same-day rush available when you send your document before noon. <strong>Price:</strong> From $39 per page (up to 250 words), certificate included — exact total confirmed in your fixed quote, within 1 business hour, before any charge.</p>
-        <div class="cert-actions">
-          <a class="btn btn-gold btn-sm" href="https://www.facebook.com/61598054044845" target="_blank" rel="noopener">Message us a photo of your document →</a>
-          <a class="btn btn-ghost btn-sm" href="mailto:robersonlanguageservices@gmail.com?subject=Certified%20translation%20quote">Email it instead</a>
-          <span>Photo or scan is fine to start.</span>
-        </div>
-      </div>
-      <div class="sheet">
-        <p class="sheet-title">We certify these every week</p>
-        <ul>
-          <li>Birth, marriage &amp; divorce certificates</li>
-          <li>Court orders, judgments &amp; probation documents</li>
-          <li>Diplomas, transcripts &amp; school records</li>
-          <li>USCIS &amp; immigration packets</li>
-          <li>Medical records &amp; vaccination records</li>
-          <li>Driver’s licenses, IDs &amp; legal affidavits</li>
-        </ul>
-        <p class="sheet-note">Notarization available on request — mention it when you message us and we’ll include it in the quote.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="languages">
-    <div class="section-head">
-      <h2>Languages</h2>
-      <p class="lede">We don’t claim 300 languages from a call center overseas. We offer 25+ languages with <strong>local, vetted linguists who can actually show up in Fort Worth and Dallas</strong> — matched fast, and growing as we credential more local linguists. Spanish and ASL every day. Don’t see your language? Message us — if we can’t staff it locally to our standard, we’ll tell you honestly within the hour.</p>
-    </div>
-    <div class="lang-flow">
-      <span>Spanish</span><span>American Sign Language (ASL)</span><span>Mandarin</span><span>Cantonese</span><span>Arabic</span><span>Vietnamese</span><span>Korean</span><span>French</span><span>German</span><span>Russian</span><span>Ukrainian</span><span>Portuguese</span><span>Italian</span><span>Japanese</span><span>Hindi</span><span>Urdu</span><span>Bengali</span><span>Punjabi</span><span>Polish</span><span>Tagalog</span><span>Haitian Creole</span><span>Somali</span><span>Amharic</span><span>Swahili</span><span class="more">+ more on request</span>
-    </div>
+    <p class="audit-line">Background-checked linguists · Full audit trail on every job — who matched, accepted, arrived, and reviewed it · Fill rate, on-time rate, and response time tracked on every job.</p>
   </section>
 
   <section class="section" id="local">
@@ -346,51 +272,6 @@
       <div class="ind-item"><b>Healthcare across DFW</b><span>JPS Health Network, Cook Children’s, clinics in Arlington, Haltom City, North Richland Hills and Dallas — with healthcare-trained, HIPAA-aware interpreters.</span></div>
       <div class="ind-item"><b>Schools families trust</b><span>Fort Worth ISD, White Settlement ISD and Dallas-area schools — IEPs, ARDs, parent conferences and enrollment, ASL included.</span></div>
       <div class="ind-item"><b>Probation &amp; CSCD — our specialty</b><span>The niche the nationals ignore. Check-ins, classes, conditions paperwork and transcription for supervision programs, handled by linguists who know the process.</span></div>
-    </div>
-    <div class="sheet terms">
-      <p class="sheet-title">Clear terms — published, not buried</p>
-      <div class="terms-grid">
-        <div class="term-row"><span>Fixed written quote</span><b>Within 1 business hour</b></div>
-        <div class="term-row"><span>On-site minimum</span><b>2 hours · Video 1 hour</b></div>
-        <div class="term-row"><span>Standard translation</span><b>24–48 hours · Rush same-day*</b></div>
-        <div class="term-row"><span>Certified translation</span><b>From $39/page, certificate included</b></div>
-        <div class="term-row"><span>Cancellation</span><b>Free up to 24 hrs before (on-site)</b></div>
-        <div class="term-row"><span>Billing</span><b>No charge until you approve · Net 30 for accounts</b></div>
-      </div>
-      <p class="sheet-note">*Rush depends on length and language — confirmed in your quote, never assumed. After-hours fee, if any, is in the quote up front.</p>
-    </div>
-  </section>
-
-  <section class="section" id="industries">
-    <div class="section-head">
-      <h2>Who we serve</h2>
-      <p class="lede">Built for the places where a wrong word costs real money — or someone’s case.</p>
-    </div>
-    <div class="ind">
-      <div class="ind-item"><b>Courts &amp; legal</b><span>Hearings, depositions, attorney meetings. Licensed court interpreters available.</span></div>
-      <div class="ind-item"><b>Medical</b><span>Clinics, hospitals, and therapy visits, with healthcare-trained interpreters.</span></div>
-      <div class="ind-item"><b>Probation &amp; CSCD</b><span>Check-ins, classes, and documents for supervision programs.</span></div>
-      <div class="ind-item"><b>Schools</b><span>Parent meetings, IEPs, and enrollment — ASL and spoken languages.</span></div>
-      <div class="ind-item"><b>Business</b><span>HR meetings, safety training, and customer appointments.</span></div>
-      <div class="ind-item"><b>Government</b><span>Agencies and public programs that need documented, reliable coverage.</span></div>
-    </div>
-  </section>
-
-  <section class="section" id="how">
-    <div class="section-head">
-      <h2>How it works</h2>
-      <p class="lede">Four steps, all visible. You always know where your job stands — no chasing, no guessing.</p>
-    </div>
-    <div class="steps" aria-label="How it works">
-      <span><b>1.</b> You ask — quote in &lt;60 min</span><span class="arrow">→</span>
-      <span><b>2.</b> AI matches, human confirms (~2 min)</span><span class="arrow">→</span>
-      <span><b>3.</b> Track it live</span><span class="arrow">→</span>
-      <span><b>4.</b> Job done &amp; reviewed</span>
-    </div>
-    <p class="audit-line">Background-checked linguists · Full audit trail on every job — who matched, accepted, arrived, and reviewed it · Fill rate, on-time rate, and response time tracked on every job.</p>
-    <div class="rule">
-      <h3>Our one rule</h3>
-      <p>A computer can help draft and match. <strong>A real, qualified person always does the final job.</strong> No exceptions.</p>
     </div>
   </section>
 

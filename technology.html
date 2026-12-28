@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="How Roberson Language Services works — AI Smart Match, AI draft with human review, instant quotes & smart scheduling, and live tracking with a full audit trail on every job." />
+<link rel="icon" type="image/png" href="assets/logo-mark.png" />
+<title>Technology — Roberson Language Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light;
+    --navy:#0a2654;
+    --navy-2:#123468;
+    --gold:#b08d3c;
+    --gold-soft:#f3e9d2;
+    --bg:#f6f7f5;
+    --paper:#ffffff;
+    --ink:#17202b;
+    --muted:#66707e;
+    --faint:#98a0ac;
+    --line:#e6e7e2;
+    --shadow:0 1px 2px rgba(10,38,84,.04),0 12px 32px -12px rgba(10,38,84,.12);
+    --serif:"Newsreader",Georgia,"Times New Roman",serif;
+    --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--gold-soft)}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
+  @media(min-width:720px){.wrap{padding:0 32px 80px}}
+
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 18px}
+  .brand-wrap{display:flex;align-items:center;gap:15px;min-width:0;text-decoration:none}
+  .brand-logo{height:60px;width:auto;display:block;flex:0 0 auto}
+  @media(max-width:480px){.brand-logo{height:50px}}
+  .brand{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:-.01em;line-height:1;color:var(--navy)}
+  .brand em{font-style:italic;color:var(--gold);font-weight:500}
+  .brand small{display:block;font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.02em;color:var(--muted);margin-top:6px}
+  .top-cta{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);background:#fff;padding:7px 12px;border-radius:999px;white-space:nowrap;text-decoration:none}
+  .sitenav{display:flex;gap:2px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+  .sitenav a{padding:8px 14px;border-radius:999px;font-weight:600;font-size:14.5px;color:var(--muted);text-decoration:none}
+  .sitenav a:hover{background:#fff;color:var(--navy)}
+
+  .hero{padding:48px 0 8px;max-width:860px}
+  @media(min-width:720px){.hero{padding:64px 0 16px}}
+  .hero-logo{height:150px;width:auto;max-width:78vw;display:block;margin-bottom:28px}
+  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,6.2vw,64px);line-height:1.04;letter-spacing:-.015em;margin:0 0 20px;color:var(--navy)}
+  .hero h1 em{font-style:italic;color:var(--gold)}
+  .hero p{margin:0 0 28px;color:var(--muted);font-size:18px;line-height:1.65;max-width:600px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .hero-stats{display:flex;gap:0;flex-wrap:wrap;margin-top:44px}
+  .hero-stats>div{padding:0 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+  .hero-stats>div:last-child{border-right:0;margin-right:0;padding-right:0}
+  .hero-stats b{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1;color:var(--navy)}
+  .hero-stats span{font-size:13px;color:var(--muted)}
+  .promise{margin-top:22px;font-size:14.5px;color:var(--muted);max-width:640px}
+  .promise strong{color:var(--navy)}
+
+  .btn{border:0;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15.5px;min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-gold{background:var(--navy);color:#fff;box-shadow:var(--shadow)}
+  .btn-gold:hover{background:var(--navy-2)}
+  .btn-ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px #cfd4da}
+  .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--navy)}
+  .btn-sm{padding:10px 18px;min-height:44px;font-size:14px;width:auto}
+
+  .section{margin-top:72px}
+  .section-head{display:grid;gap:6px;margin-bottom:28px}
+  @media(min-width:820px){.section-head{grid-template-columns:280px 1fr;gap:32px;align-items:start}}
+  .section h2{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;letter-spacing:-.01em;margin:0;color:var(--navy)}
+  .section .lede{margin:4px 0 0;color:var(--muted);font-size:16.5px;line-height:1.65;max-width:560px}
+  .section .lede strong{color:var(--ink)}
+
+  .svc{border-top:1px solid var(--line)}
+  .svc-item{display:grid;gap:4px;padding:24px 4px;border-bottom:1px solid var(--line)}
+  @media(min-width:720px){.svc-item{grid-template-columns:56px 1fr auto;gap:24px;align-items:baseline;padding:28px 4px}}
+  .svc-num{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--gold)}
+  .svc-item h3{font-family:var(--serif);margin:0 0 4px;font-size:24px;font-weight:600;color:var(--navy)}
+  .svc-item p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6;max-width:560px}
+  .svc-item p strong{color:var(--ink)}
+  .svc-item p a{color:var(--navy);font-weight:700}
+  .svc-price{font-weight:700;font-size:15px;color:var(--navy);white-space:nowrap}
+  .svc-price small{display:block;font-weight:500;color:var(--faint);font-size:12.5px;text-align:left}
+  @media(min-width:720px){.svc-price small{text-align:right}}
+  .fineprint{font-size:14px;color:var(--muted);margin-top:16px}
+
+  .tech-stats{display:flex;gap:0;flex-wrap:wrap;margin-bottom:32px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tech-stats>div{padding:0 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+  .tech-stats>div:last-child{border-right:0;margin-right:0;padding-right:0}
+  .tech-stats b{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1;color:var(--navy)}
+  .tech-stats span{font-size:13px;color:var(--muted)}
+
+  .cert-grid{display:grid;gap:28px}
+  @media(min-width:820px){.cert-grid{grid-template-columns:1.15fr .85fr}}
+  .cert-copy p{margin:0 0 14px;font-size:16.5px;line-height:1.7}
+  .cert-copy p.note{font-size:15.5px;color:var(--muted)}
+  .cert-copy strong{color:var(--ink)}
+  .cert-actions{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .cert-actions span{font-size:13.5px;color:var(--muted)}
+  .sheet{background:var(--paper);border-radius:22px;box-shadow:var(--shadow);padding:24px 26px}
+  .sheet .sheet-title{font-weight:700;color:var(--navy);margin:0 0 12px}
+  .sheet ul{margin:0;padding-left:18px;line-height:1.9;font-size:15.5px}
+  .sheet .sheet-note{margin:14px 0 0;font-size:13.5px;color:var(--muted)}
+
+  .lang-flow{columns:2;column-gap:40px;font-size:16.5px;line-height:2.05;color:var(--ink)}
+  @media(min-width:720px){.lang-flow{columns:3}}
+  .lang-flow span{display:block;break-inside:avoid}
+  .lang-flow span::before{content:"·";color:var(--gold);font-weight:800;margin-right:10px}
+  .lang-flow .more{color:var(--muted);font-style:italic;font-family:var(--serif)}
+
+  .ind{display:grid;gap:0 48px}
+  @media(min-width:720px){.ind{grid-template-columns:1fr 1fr}}
+  .ind-item{padding:18px 0;border-bottom:1px solid var(--line)}
+  .ind-item b{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--navy);display:block;margin-bottom:2px}
+  .ind-item span{font-size:15px;color:var(--muted);line-height:1.6}
+
+  .terms{margin-top:28px}
+  .terms .sheet-title{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--navy);margin:0 0 6px}
+  .terms-grid{display:grid;gap:0}
+  @media(min-width:720px){.terms-grid{grid-template-columns:1fr 1fr;gap:0 36px}}
+  .term-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:center}
+  .term-row span{color:var(--muted)}
+  .term-row b{text-align:right}
+  .terms .sheet-note{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+
+  .steps{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 2px 0;font-size:15.5px;color:var(--muted)}
+  .steps b{color:var(--navy);font-weight:700}
+  .steps .arrow{color:var(--gold);font-weight:800}
+  .audit-line{font-size:14px;color:var(--muted);margin:14px 2px 0}
+  .rule{background:var(--navy);border-radius:28px;padding:32px 28px;color:#fff;margin-top:32px}
+  @media(min-width:720px){.rule{padding:40px 44px}}
+  .rule h3{font-family:var(--serif);color:#fff;margin:0 0 8px;font-size:26px;font-weight:600}
+  .rule p{margin:0;color:#d5dce8;line-height:1.65;font-family:var(--serif);font-size:20px}
+  .rule p strong{color:#fff}
+
+  .hire{background:var(--gold-soft);border-radius:28px;padding:32px 28px;margin-top:72px;display:grid;gap:20px}
+  @media(min-width:820px){.hire{grid-template-columns:1fr auto;align-items:center;padding:40px 44px}}
+  .hire h3{font-family:var(--serif);margin:0 0 6px;font-size:28px;font-weight:600;line-height:1.15;color:var(--navy)}
+  .hire p{margin:0;color:#5c5340;font-size:16px;max-width:560px;line-height:1.65}
+  .hire .pay{font-family:var(--serif);font-style:italic;color:var(--gold)}
+
+  .contact-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .contact .lede a{color:var(--navy);font-weight:700}
+
+  footer{text-align:center;color:var(--faint);font-size:13px;line-height:1.7;margin-top:56px;padding:0 8px}
+  .footer-logo{height:148px;width:auto;max-width:80vw;display:block;margin:0 auto 16px}
+  footer a{color:var(--muted);font-weight:600;text-decoration:none}
+  footer a:hover{color:var(--navy)}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  .section.first{margin-top:40px}
+  .sitenav a.active{background:#fff;color:var(--navy)}
+  .svc-item h3 a{color:var(--navy);text-decoration:none}
+  .svc-item h3 a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="brand-wrap" href="index.html">
+      <img class="brand-logo" src="assets/logo-mark.png" alt="Roberson Language Services logo" width="700" height="652">
+      <span class="brand">Roberson <em>Language</em> Services
+        <small>Interpreters &amp; translators — booked in minutes</small>
+      </span>
+    </a>
+    <a class="top-cta" href="index.html#contact">Get a quote</a>
+  </div>
+
+  <nav class="sitenav" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services &amp; Rates</a>
+    <a href="certified.html">Certified Translation</a>
+    <a href="technology.html" class="active" aria-current="page">Technology</a>
+    <a href="careers.html">Careers</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+
+  <section class="section first" id="technology">
+    <div class="section-head">
+      <h2>Built to be ahead — AI where it helps, humans where it counts</h2>
+      <p class="lede">National firms still run on inboxes and phone trees. We run on a system that matches, drafts, tracks, and proves every job — so you get speed without losing accuracy or accountability.</p>
+    </div>
+
+    <div class="tech-stats">
+      <div><b>~2 min</b><span>Average AI match time</span></div>
+      <div><b>47 sec</b><span>Avg. phone connect</span></div>
+      <div><b>24–48 hr</b><span>Standard translation delivery</span></div>
+      <div><b>Live</b><span>Status on every job, no calls needed</span></div>
+    </div>
+
+    <div class="svc">
+      <div class="svc-item">
+        <span class="svc-num">AI</span>
+        <div>
+          <h3>AI Smart Match in seconds, not hours</h3>
+          <p>Our matching engine scores every available linguist instantly — language pair, court/medical certification, setting experience, distance to your location, and past ratings for that exact job type. The best fit gets the offer first with a countdown timer. If they pass, it moves to the next linguist automatically — and a human confirms every match before it’s final.</p>
+        </div>
+        <div class="svc-price">~2 min<small>average match time</small></div>
+      </div>
+      <div class="svc-item">
+        <span class="svc-num">AI</span>
+        <div>
+          <h3>AI draft, human perfected — every time</h3>
+          <p>For documents and transcription, AI creates a fast first draft with speaker labels, timestamps, and terminology checks. A qualified linguist then edits every line, and a second linguist reviews before delivery. That’s how we hit 24–48 hour turnarounds without cutting corners — and why we can promise 100% human final review.</p>
+        </div>
+        <div class="svc-price">2-person<small>review on documents</small></div>
+      </div>
+      <div class="svc-item">
+        <span class="svc-num">AI</span>
+        <div>
+          <h3>Instant quotes &amp; smart scheduling</h3>
+          <p>Send a document and we count words, detect the language, and flag certification needs right away — so your fixed quote arrives within one business hour, itemized. For interpreting, real availability is checked before anything is confirmed, double-booking is prevented, and reminders go out automatically. No back-and-forth emails to lock a time.</p>
+        </div>
+        <div class="svc-price">&lt; 60 min<small>fixed written quote</small></div>
+      </div>
+      <div class="svc-item">
+        <span class="svc-num">✓</span>
+        <div>
+          <h3>Proof, privacy &amp; performance on record</h3>
+          <p>Every job leaves an audit trail: who was matched, when they accepted, when they arrived or connected, and who reviewed the work. Files move through encrypted channels — not personal email. Linguists are background-checked and credential-verified before they ever see a job, with HIPAA-aware handling for medical work and strict confidentiality for court and probation matters. Fill rate, on-time rate, and response time are tracked on every job, so problems get fixed before you ever feel them.</p>
+        </div>
+        <div class="svc-price">Tracked<small>audit trail per job</small></div>
+      </div>
+    </div>
+    <div class="rule">
+      <h3>Our one rule</h3>
+      <p>A computer can help draft and match. <strong>A real, qualified person always does the final job.</strong> No exceptions.</p>
+    </div>
+  </section>
+
+  <footer>
+    <img class="footer-logo" src="assets/logo.png" alt="Roberson Language Services — Translation, Interpretation, Transcription" width="1000" height="895" loading="lazy">
+    <div>Roberson Language Services · White Settlement, Texas · Serving Fort Worth &amp; Dallas<br>
+    <a href="mailto:robersonlanguageservices@gmail.com">robersonlanguageservices@gmail.com</a> · <a href="https://www.facebook.com/61598054044845" target="_blank" rel="noopener">Facebook</a> · <a href="careers.html">Work with us</a></div>
+  </footer>
+</div>
+</body>
+</html>
