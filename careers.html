@@ -101,6 +101,18 @@
   .apply p{margin:0;color:#5c5340;font-size:16px;max-width:560px;line-height:1.65}
   .apply-actions{display:grid;gap:10px}
 
+  /* Cohort interest form — field styles mirror apply.html */
+  .apply.cohort{display:block;margin-top:28px}
+  .cohort-form{display:grid;gap:18px;margin-top:22px}
+  .cohort-form .grid2{display:grid;gap:16px}
+  @media(min-width:720px){.cohort-form .grid2{grid-template-columns:1fr 1fr}}
+  .cohort-form label.flabel{display:block;font-weight:700;font-size:14.5px;color:var(--navy);margin-bottom:7px}
+  .cohort-form label.flabel .req{color:#8a6d1f}
+  .cohort-form input[type="text"],.cohort-form input[type="email"]{width:100%;border:1.5px solid #cfd4da;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+  .cohort-form input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+  .cohort-form .submit-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .cohort-form .form-note{font-size:13.5px;color:#5c5340;margin:0;flex:1;min-width:220px}
+
   footer{text-align:center;color:var(--faint);font-size:13px;line-height:1.7;margin-top:56px;padding:0 8px}
   .footer-logo{height:148px;width:auto;max-width:80vw;display:block;margin:0 auto 16px}
   footer a{color:var(--muted);font-weight:600;text-decoration:none}
@@ -189,6 +201,41 @@
       </div>
       <div class="apply-actions">
         <a class="btn btn-gold" href="https://rlsdfw.gumroad.com/l/avhpn">See the course →</a>
+      </div>
+    </div>
+    <div class="apply cohort">
+      <div>
+        <h3>Coming soon: JBCC Court Interpreter Orientation — first cohort forming</h3>
+        <p>Thinking about court interpreting? We’re forming our first orientation cohort for aspiring Texas court interpreters: a live online, one-day session taught by a Texas Master Licensed Court Interpreter. 20 seats, $129. The cohort runs once enrollment reaches 6 students, and the date is announced to the interest list first. Joining the list is free and carries no obligation. Completing the orientation is one step toward JBCC licensure — the license itself is granted by the Judicial Branch Certification Commission (JBCC).</p>
+        <form class="cohort-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="ec5d56ae-9f62-4635-a652-bec135d7325b">
+          <input type="hidden" name="subject" value="RLS Orientation Cohort Interest">
+          <input type="hidden" name="from_name" value="RLS Website Cohort Interest Form">
+          <input type="hidden" name="redirect" value="https://robersonlanguageservices.com/thanks.html">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="grid2">
+            <div>
+              <label class="flabel" for="c-name">Full name <span class="req">*</span></label>
+              <input type="text" id="c-name" name="Full name" placeholder="María González" required>
+            </div>
+            <div>
+              <label class="flabel" for="c-email">Email <span class="req">*</span></label>
+              <input type="email" id="c-email" name="Email" placeholder="you@example.com" required>
+            </div>
+            <div>
+              <label class="flabel" for="c-lang">Language pair <span class="req">*</span></label>
+              <input type="text" id="c-lang" name="Language pair" placeholder="Spanish–English" required>
+            </div>
+            <div>
+              <label class="flabel" for="c-city">City / State</label>
+              <input type="text" id="c-city" name="City / State" placeholder="Fort Worth, TX">
+            </div>
+          </div>
+          <div class="submit-row">
+            <button class="btn btn-gold" type="submit">Join the interest list</button>
+            <p class="form-note">Free to join, no obligation — we’ll email the date to the interest list first when the cohort opens.</p>
+          </div>
+        </form>
       </div>
     </div>
   </section>
