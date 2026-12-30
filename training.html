@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Interpreter training from Roberson Language Services — the 40-Hour Medical Interpreter Training (Spanish–English) for $449, the JBCC court interpreter orientation cohort, and exam prep in development. Preparation for CCHI, NBCMI and JBCC certification." />
+<link rel="icon" type="image/png" href="assets/logo-mark.png" />
+<title>Training — Roberson Language Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light;
+    --navy:#0a2654;
+    --navy-2:#123468;
+    --gold:#b08d3c;
+    --gold-soft:#f3e9d2;
+    --bg:#f6f7f5;
+    --paper:#ffffff;
+    --ink:#17202b;
+    --muted:#66707e;
+    --faint:#98a0ac;
+    --line:#e6e7e2;
+    --green:#177245;
+    --green-bg:#e7f3eb;
+    --shadow:0 1px 2px rgba(10,38,84,.04),0 12px 32px -12px rgba(10,38,84,.12);
+    --serif:"Newsreader",Georgia,"Times New Roman",serif;
+    --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--gold-soft)}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
+  @media(min-width:720px){.wrap{padding:0 32px 80px}}
+
+  .topbar{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:22px 0 18px;text-align:center}
+  .brand-wrap{display:flex;align-items:center;justify-content:center;min-width:0;text-decoration:none;text-align:center}
+  .brand{font-family:var(--serif);font-size:clamp(32px, 6vw, 44px);font-weight:600;letter-spacing:-.01em;line-height:1;color:var(--navy)}
+  .brand em{font-style:italic;color:var(--gold);font-weight:500}
+  .brand small{display:block;font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.02em;color:var(--muted);margin-top:6px}
+  .top-cta{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);background:#fff;padding:7px 12px;border-radius:999px;white-space:nowrap;text-decoration:none}
+  .sitenav{display:flex;gap:2px;flex-wrap:wrap;justify-content:center;border-top:1px solid var(--line);padding-top:14px}
+  .sitenav a{padding:8px 14px;border-radius:999px;font-weight:600;font-size:14.5px;color:var(--muted);text-decoration:none}
+  .sitenav a:hover{background:#fff;color:var(--navy)}
+
+  .hero{padding:48px 0 8px;max-width:860px}
+  @media(min-width:720px){.hero{padding:64px 0 16px}}
+  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,5.6vw,56px);line-height:1.05;letter-spacing:-.015em;margin:0 0 20px;color:var(--navy)}
+  .hero h1 em{font-style:italic;color:var(--gold)}
+  .hero p{margin:0 0 28px;color:var(--muted);font-size:18px;line-height:1.65;max-width:620px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+  .btn{border:0;border-radius:999px;padding:14px 24px;font-weight:700;font-size:15.5px;min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-gold{background:var(--navy);color:#fff;box-shadow:var(--shadow)}
+  .btn-gold:hover{background:var(--navy-2)}
+  .btn-ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px #cfd4da}
+  .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--navy)}
+
+  .section{margin-top:72px}
+  .section-head{display:grid;gap:6px;margin-bottom:28px}
+  @media(min-width:820px){.section-head{grid-template-columns:280px 1fr;gap:32px;align-items:start}}
+  .section h2{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;letter-spacing:-.01em;margin:0;color:var(--navy)}
+  .section .lede{margin:4px 0 0;color:var(--muted);font-size:16.5px;line-height:1.65;max-width:560px}
+  .section .lede strong{color:var(--ink)}
+
+  /* Honesty banner — preparation, never the credential */
+  .creed{background:var(--paper);border:1.5px solid var(--gold);border-radius:22px;box-shadow:var(--shadow);padding:26px 28px;margin-top:40px}
+  .creed h2{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.15;letter-spacing:-.01em;margin:0 0 8px;color:var(--navy)}
+  .creed p{margin:0;color:var(--muted);font-size:16.5px;line-height:1.65;max-width:760px}
+  .creed p strong{color:var(--ink)}
+
+  /* Course list — open rows, same language as the client terms sheet */
+  .sheet{background:var(--paper);border-radius:22px;box-shadow:var(--shadow);padding:24px 26px}
+  .pay-grid{display:grid;gap:0}
+  .pay-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;align-items:center}
+  .pay-row:last-child{border-bottom:0}
+  .pay-row span{color:var(--muted)}
+  .pay-row b{text-align:right}
+  .sheet-note{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+  .soon{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);background:#fff;padding:2px 8px;border-radius:999px;margin-left:8px;white-space:nowrap}
+
+  .apply{background:var(--gold-soft);border-radius:28px;padding:32px 28px;margin-top:72px;display:grid;gap:20px}
+  @media(min-width:820px){.apply{grid-template-columns:1fr auto;align-items:center;padding:40px 44px}}
+  .apply h3{font-family:var(--serif);margin:0 0 6px;font-size:28px;font-weight:600;line-height:1.15;color:var(--navy)}
+  .apply p{margin:0;color:#5c5340;font-size:16px;max-width:560px;line-height:1.65}
+  .apply-actions{display:grid;gap:10px}
+  .section .apply{margin-top:0}
+
+  /* Cohort interest form — field styles mirror apply.html */
+  .apply.cohort{display:block;margin-top:28px}
+  .cohort-form{display:grid;gap:18px;margin-top:22px}
+  .cohort-form .grid2{display:grid;gap:16px}
+  @media(min-width:720px){.cohort-form .grid2{grid-template-columns:1fr 1fr}}
+  .cohort-form label.flabel{display:block;font-weight:700;font-size:14.5px;color:var(--navy);margin-bottom:7px}
+  .cohort-form label.flabel .req{color:#8a6d1f}
+  .cohort-form input[type="text"],.cohort-form input[type="email"]{width:100%;border:1.5px solid #cfd4da;border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+  .cohort-form input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+  .cohort-form .submit-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .cohort-form .form-note{font-size:13.5px;color:#5c5340;margin:0;flex:1;min-width:220px}
+
+  footer{text-align:center;color:var(--faint);font-size:13px;line-height:1.7;margin-top:56px;padding:0 8px}
+  .footer-logo{height:148px;width:auto;max-width:80vw;display:block;margin:0 auto 16px}
+  footer a{color:var(--muted);font-weight:600;text-decoration:none}
+  footer a:hover{color:var(--navy)}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+  .watermark{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(72vw,660px);z-index:0;pointer-events:none;opacity:.08}
+  .watermark img{display:block;width:100%;height:auto}
+  .wrap{position:relative;z-index:1}
+</style>
+</head>
+<body>
+<div class="watermark" aria-hidden="true"><img src="assets/logo.png" alt="" width="1000" height="895"></div>
+<div class="wrap">
+
+  <div class="topbar">
+    <a class="brand-wrap" href="index.html">
+      <span class="brand">Roberson <em>Language</em> Services
+        <small>Interpreters &amp; translators — booked in minutes</small>
+      </span>
+    </a>
+    <a class="top-cta" href="index.html#contact">Get a quote</a>
+  </div>
+
+  <nav class="sitenav" aria-label="Site">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services &amp; Rates</a>
+    <a href="training.html" class="active" aria-current="page">Training</a>
+    <a href="certified.html">Certified Translation</a>
+    <a href="technology.html">Technology</a>
+    <a href="careers.html">Careers</a>
+    <a href="faq.html">FAQ</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Training for medical &amp; court <em>interpreters.</em></h1>
+    <p>Preparation courses that help you qualify for the credentials that pay more — the 40 hours of training behind CCHI and NBCMI healthcare certification, and the orientation behind a Texas JBCC court interpreter license.</p>
+  </section>
+
+  <div class="creed">
+    <h2>We sell preparation — never the credential.</h2>
+    <p>Roberson Language Services does not grant certifications or licenses. <strong>Healthcare interpreter certification is granted only by CCHI or NBCMI, and Texas court interpreter licensure is granted only by the JBCC</strong> — in every case, after you pass their exams. Our courses prepare you to get there.</p>
+  </div>
+
+  <section class="section" id="medical">
+    <div class="section-head">
+      <h2>Available now</h2>
+      <p class="lede">Start today — no cohort, no waiting list. Certified linguists earn at Tier 2, and the fastest route there starts with 40 hours of healthcare interpreter training.</p>
+    </div>
+    <div class="apply">
+      <div>
+        <h3>40-Hour Medical Interpreter Training (Spanish–English) — $449</h3>
+        <p>This course provides the 40 hours of healthcare interpreter training that CCHI and NBCMI require before you may apply for their certification exams. Certification itself is granted only by CCHI or NBCMI after you pass their exams. Complete the training, pass your exam, and you move up to Tier 2 certified pay.</p>
+      </div>
+      <div class="apply-actions">
+        <a class="btn btn-gold" href="https://rlsdfw.gumroad.com/l/avhpn">See the course →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cohort">
+    <div class="section-head">
+      <h2>First cohort forming</h2>
+      <p class="lede">The first piece of our Texas court interpreter track. Join the interest list and you’ll hear the date before anyone else.</p>
+    </div>
+    <div class="apply cohort">
+      <div>
+        <h3>Coming soon: JBCC Court Interpreter Orientation — first cohort forming</h3>
+        <p>Thinking about court interpreting? We’re forming our first orientation cohort for aspiring Texas court interpreters: a live online, one-day session taught by a Texas Master Licensed Court Interpreter. 20 seats, $129. The cohort runs once enrollment reaches 6 students, and the date is announced to the interest list first. Joining the list is free and carries no obligation. Completing the orientation is one step toward JBCC licensure — the license itself is granted by the Judicial Branch Certification Commission (JBCC).</p>
+        <form class="cohort-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="ec5d56ae-9f62-4635-a652-bec135d7325b">
+          <input type="hidden" name="subject" value="RLS Orientation Cohort Interest">
+          <input type="hidden" name="from_name" value="RLS Website Cohort Interest Form">
+          <input type="hidden" name="redirect" value="https://robersonlanguageservices.com/thanks.html">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="grid2">
+            <div>
+              <label class="flabel" for="c-name">Full name <span class="req">*</span></label>
+              <input type="text" id="c-name" name="Full name" placeholder="María González" required>
+            </div>
+            <div>
+              <label class="flabel" for="c-email">Email <span class="req">*</span></label>
+              <input type="email" id="c-email" name="Email" placeholder="you@example.com" required>
+            </div>
+            <div>
+              <label class="flabel" for="c-lang">Language pair <span class="req">*</span></label>
+              <input type="text" id="c-lang" name="Language pair" placeholder="Spanish–English" required>
+            </div>
+            <div>
+              <label class="flabel" for="c-city">City / State</label>
+              <input type="text" id="c-city" name="City / State" placeholder="Fort Worth, TX">
+            </div>
+          </div>
+          <div class="submit-row">
+            <button class="btn btn-gold" type="submit">Join the interest list</button>
+            <p class="form-note">Free to join, no obligation — we’ll email the date to the interest list first when the cohort opens.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="coming-soon">
+    <div class="section-head">
+      <h2>In development</h2>
+      <p class="lede">More preparation courses are on the way. Prices are set; enrollment opens as each course is finished — there’s nothing to buy here yet.</p>
+    </div>
+    <div class="sheet">
+      <div class="pay-grid">
+        <div class="pay-row"><span>CCHI/NBCMI Exam Review <em class="soon">In development</em></span><b>$149</b></div>
+        <div class="pay-row"><span>JBCC Written Exam Prep <em class="soon">In development</em></span><b>$149</b></div>
+        <div class="pay-row"><span>JBCC Oral Exam Prep — optional instructor-graded practice +$150 <em class="soon">In development</em></span><b>$299</b></div>
+        <div class="pay-row"><span>RLS Skills Assessment <em class="soon">In development</em></span><b>$95</b></div>
+        <div class="pay-row"><span>Texas Court Interpreter Track bundle — orientation + written prep + oral prep <em class="soon">In development</em></span><b>$449</b></div>
+      </div>
+      <p class="sheet-note">The orientation cohort above is the first piece of the Texas Court Interpreter Track — joining its interest list is the fastest way to hear when the rest of the track opens.</p>
+    </div>
+  </section>
+
+  <footer>
+    <img class="footer-logo" src="assets/logo.png" alt="Roberson Language Services — Translation, Interpretation, Transcription" width="1000" height="895" loading="lazy">
+    <div>Roberson Language Services · White Settlement, Texas · Serving Fort Worth &amp; Dallas<br>
+    <a href="mailto:robersonlanguageservices@gmail.com">robersonlanguageservices@gmail.com</a> · <a href="https://www.facebook.com/61598054044845" target="_blank" rel="noopener">Facebook</a> · <a href="careers.html">Work with us</a></div>
+  </footer>
+</div>
+</body>
+</html>
